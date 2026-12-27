@@ -23,7 +23,7 @@ namespace PiperSharp.Models
         public Dictionary<string, int> SpeakerIdMap { get; set; }
     
         [JsonPropertyName("files")]
-        public Dictionary<string, dynamic> Files { get; set; }
+        public Dictionary<string, JsonElement> Files { get; set; }
     
         [JsonPropertyName("language")]
         public VoiceLanguage Language { get; set; }
